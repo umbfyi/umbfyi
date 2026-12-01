@@ -2,6 +2,17 @@
 
 What Matt was offered each week and what he chose, newest first. The skill reads this before writing (step 3) and adds to it after saving (step 8). Look for patterns in what he picks and passes on.
 
+## 2026-12-02
+
+Offered (phone mode, no reply yet):
+1. News-led: Forms, Engage & Automate MCP Servers Out, UmbSocial Out of Beta, 24 Days Is Back and much more...
+2. Theme-led: Forms, Engage & Automate MCP Servers Out, Social Posting with Umbraco Automate, 24 Days Is Back and much more...
+3. Community-led: Forms, Engage & Automate MCP Servers Out, umbraCoffee's Big Announcement, Umbraco Cloud Field Notes and much more...
+
+Recommended: 2. Put in: 2 (phone mode, Matt not asked).
+
+Suggests: themes have won the last weeks, so the theme (UmbSocial plus nine Automate social providers) led.
+
 ## 2026-11-25
 
 Offered:

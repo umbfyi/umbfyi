@@ -35,6 +35,13 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | tips | 1 keep / 1 drop / 0 unsure | none (phone mode) | auto |
+| 2026-12-02 | items | 31 keep / 12 changed / 19 drop / 0 unsure, 24 Days heading added | none (phone mode) | auto |
+| 2026-12-02 | social | 10 shown, added 4 (2 unsure left out and shown) | none (phone mode) | auto |
+| 2026-12-02 | puzzle | TOKEN, BRANCH, DEPLOY; TOKEN put in | none (phone mode) | auto |
+| 2026-12-02 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
+| 2026-12-02 | linkedin | 1 draft, put in | none (phone mode) | auto |
+| 2026-12-02 | fixes | 0 found (UmbSocial moved to lead its package group as own tidy) | none (phone mode) | clean |
 | 2026-11-25 | tips | replay: 1 keep / 3 drop | none | replay: agrees |
 | 2026-11-25 | items | not recorded | moved 2 breaking changes to top of HQ | changed |
 | 2026-11-25 | preheader | 3 angles, recommendation not recorded | picked #2, unedited | unknown |
