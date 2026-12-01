@@ -2,6 +2,7 @@
 # Send Matt a phone alert through Pushover: the backup to the Claude app's own alert.
 #   pushover.sh "<message>" [<link>] [<link title>]
 # The link (e.g. this run's Claude session) shows as a button on the alert.
+# Sound: PUSHOVER_SOUND if set, else "gamelan" (a soft chime). Matt picked it 01-12-2026.
 # Needs PUSHOVER_TOKEN (the app token) and PUSHOVER_USER (Matt's user key), from the
 # environment or ~/.umbfyi-tips.env. Never commit them: this repo is public.
 set -euo pipefail
@@ -18,6 +19,7 @@ fi
 
 args=(--form-string "token=$PUSHOVER_TOKEN" --form-string "user=$PUSHOVER_USER"
       --form-string "title=UMB.FYI" --form-string "message=$1")
+args+=(--form-string "sound=${PUSHOVER_SOUND:-gamelan}")
 [[ -n "${2:-}" ]] && args+=(--form-string "url=$2" --form-string "url_title=${3:-Open the session}")
 
 out=$(curl -s --max-time 20 "${args[@]}" https://api.pushover.net/1/messages.json)
