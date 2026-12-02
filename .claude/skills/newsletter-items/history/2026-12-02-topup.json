@@ -1,0 +1,96 @@
+{
+ "issue": "2026-12-02",
+ "savedAt": "2026-12-02T06:07:06Z",
+ "summary": {
+  "workflow": 5,
+  "proposed": {
+   "keep": 1,
+   "changed": 1,
+   "drop": 3,
+   "unsure": 0
+  },
+  "inIssue": 2,
+  "mattFlippedOrEdited": 1
+ },
+ "items": [
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.automate.github",
+   "title": "Umbraco.Community.Automate.GitHub",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "automation",
+    "github"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "umbracoautomate",
+    "github"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://carlcod.es/things-ive-done/",
+   "title": "Things I've done",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "infrastructure",
+    "docker"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.BorgerDk/releases/tag/v17.0.0-alpha003",
+   "title": "Limbo.Umbraco.BorgerDk 17.0.0-alpha003",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": [
+    "summary"
+   ]
+  },
+  {
+   "link": "https://carlcod.es/authors/carl-sargunar/",
+   "title": "Carl Sargunar",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://carlcod.es/about/",
+   "title": "Just who is Carl?",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  }
+ ]
+}
