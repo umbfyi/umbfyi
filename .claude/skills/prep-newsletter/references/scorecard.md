@@ -11,7 +11,7 @@ Matt, 25-11-2026: only ask what needs his approval. So in phone mode (the schedu
 - **While on the Ask line:** the run still applies its own pick (so the issue is complete), then shows it to Matt in the end message. No reply means he agrees.
 - **Coming off it:** check steps (tips, items, social, fixes, topup) after 6 issues in a row marked `clean`. Taste steps (puzzle, preheader, LinkedIn) once Matt took the pick unedited in at least 5 of the last 6 issues. `replay`, `unknown` and `skipped` rows don't count and don't break a streak. When one qualifies, take it off and tell him in one line in the end message: "I'll stop asking about <step>. Say if I get one wrong."
 
-Ask: none.
+Ask: items (02-12-2026, Matt dropped a wrong `theming` tag on a post about package dashboards using the backoffice UI library).
 
 Laptop runs (not phone mode) still stop at every step, as the skills say, and log rows the same way.
 
@@ -36,7 +36,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
 | 2026-12-02 | tips | 1 keep / 1 drop / 0 unsure | none (phone mode) | auto |
-| 2026-12-02 | items | 31 keep / 12 changed / 19 drop / 0 unsure, 24 Days heading added | none (phone mode) | auto |
+| 2026-12-02 | items | 31 keep / 12 changed / 19 drop / 0 unsure, 24 Days heading added | dropped `theming` from the baryo.dev UUI dashboards post: theming is for backoffice theming or front-end templates (uSkinned), not using the backoffice UI library | wrong |
 | 2026-12-02 | social | 10 shown, added 4 (2 unsure left out and shown) | none (phone mode) | auto |
 | 2026-12-02 | puzzle | TOKEN, BRANCH, DEPLOY; TOKEN put in | none (phone mode) | auto |
 | 2026-12-02 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |

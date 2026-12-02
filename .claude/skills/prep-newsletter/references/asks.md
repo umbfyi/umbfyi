@@ -2,6 +2,13 @@
 
 Things Matt asked for during newsletter prep that the skills didn't do by themselves, and how they went. Read at the start of each prep; anything that keeps coming up should move into a skill. Format and rules: `../SKILL.md`, "Log Matt's asks". Newest issue first. This repo is public: no private data.
 
+## 2026-12-02
+
+- **Ask:** Drop the `theming` tag from the baryo.dev post about package dashboards using Umbraco's own UI (morning, after the top-up).
+  - **Did:** Removed it with `edit-item`, republished at 07:16 UK. Logged in `tag-corrections.md`.
+  - **Outcome:** Fixed before send.
+  - **Suggestion:** `newsletter-items` step 5 (tag review): only use `theming` for backoffice theming or front-end templates and themes. The `theme` and `styling` patterns for `theming` in `data/tag-map.json` may be too broad.
+
 ## 2026-11-25
 
 - **Ask:** Move the two breaking change announcements to the top of Umbraco HQ. They were added at positions 3 and 5, sorted by date.
