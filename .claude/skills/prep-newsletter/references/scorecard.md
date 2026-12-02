@@ -43,6 +43,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | 2026-12-02 | linkedin | 1 draft, put in | none (phone mode) | auto |
 | 2026-12-02 | fixes | 0 found (UmbSocial moved to lead its package group as own tidy) | none (phone mode) | clean |
 | 2026-12-02 | topup | 2 new, 1 unsure (1 package added, 1 package bumped to a newer version, 0 tips, 1 LinkedIn post left out and shown) | none yet (phone mode) | auto |
+| 2026-12-02 | 24days | Dear CMS, We Need to Talk: Designing for Editor MCP | none (phone mode) | auto |
 | 2026-11-25 | tips | replay: 1 keep / 3 drop | none | replay: agrees |
 | 2026-11-25 | items | not recorded | moved 2 breaking changes to top of HQ | changed |
 | 2026-11-25 | preheader | 3 angles, recommendation not recorded | picked #2, unedited | unknown |
