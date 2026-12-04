@@ -447,10 +447,11 @@
     "alias": "warrenbuckley",
     "name": "Warren Buckley",
     "description": "Hack Make Do | Umbraco old-timer | Software Engineer who loves to improve DX",
-    "url": "https://blog.hackmakedo.com",
+    "url": "https://hackmakedo.com",
     "avatar": "https://github.com/warrenbuckley.png",
     "sources": [
       "https://hackmakedo.com",
+      "https://hackmakedo.com/blog/",
       "https://blog.hackmakedo.com",
       "https://umbracocommunity.social/@warrenbuckley",
       "https://bsky.app/profile/warrenbuckley.bsky.social",
