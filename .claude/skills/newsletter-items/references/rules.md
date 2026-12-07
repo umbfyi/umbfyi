@@ -138,6 +138,7 @@ When a festival or big event (Spark, Codegarden, US Fest, UMBRAAD, UK Conference
 
 - Each issue takes that week's articles (usually about 7). Category `24days`, emoji 📰, source `https://24days.in/umbraco-cms/`.
 - They're ordinary posts otherwise: a normal summary naming the author, a read time, and topic tags.
+- Take the author names from the article page's byline, never the workflow's `author`. Those items come through Umbraco Sphere, which keeps only one author and sometimes gives a username or ID number instead of a name (e.g. "stephen-musson", "129214235").
 - Some articles have two authors. Name both in the summary ("In this post, Jane Doe and John Smith explore...").
 - Check `umbfyi.sh featured` so an article isn't repeated from last week.
 
