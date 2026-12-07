@@ -138,6 +138,7 @@ When a festival or big event (Spark, Codegarden, US Fest, UMBRAAD, UK Conference
 
 - Each issue takes that week's articles (usually about 7). Category `24days`, emoji 📰, source `https://24days.in/umbraco-cms/`.
 - They're ordinary posts otherwise: a normal summary naming the author, a read time, and topic tags.
+- Some articles have two authors. Name both in the summary ("In this post, Jane Doe and John Smith explore...").
 - Check `umbfyi.sh featured` so an article isn't repeated from last week.
 
 ## 10b. Forum
