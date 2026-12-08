@@ -54,7 +54,8 @@ Not every miss is flagged. When no read-time extractor exists for a site, the wo
 
 - Strip site names and separators the page title carries: " | Umbraco", " - DEV Community", " | by Name | Medium".
 - Packages: the title is the package name as listed on the Marketplace. Leave it.
-- Events: leave the title as the event page has it.
+- Events: leave the title as the event page has it, apart from the emoji rule below.
+- No emojis in any title. Take out any the page or post title carries ("🎄 umBristol Xmas Social 2026" becomes "umBristol Xmas Social 2026"), wherever they sit. The item's own emoji field (📆, 📰, ⚠️ and so on) is the only emoji an item gets. Matt, 08-12-2026.
 
 ## 4. Duplicates
 

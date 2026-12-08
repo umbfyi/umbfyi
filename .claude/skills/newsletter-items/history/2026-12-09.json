@@ -1,11 +1,11 @@
 {
  "issue": "2026-12-09",
- "savedAt": "2026-12-08T18:20:27Z",
+ "savedAt": "2026-12-08T18:22:41Z",
  "summary": {
   "workflow": 67,
   "proposed": {
-   "keep": 21,
-   "changed": 29,
+   "keep": 20,
+   "changed": 30,
    "drop": 25,
    "unsure": 1
   },
@@ -1138,12 +1138,14 @@
   },
   {
    "link": "https://www.meetup.com/umbristol/events/317355576/",
-   "title": "🎄 umBristol Xmas Social 2026",
+   "title": "umBristol Xmas Social 2026",
    "origin": "workflow",
    "workflowGroup": "Events",
    "workflowTags": [],
-   "proposed": "keep",
-   "claudeChanged": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "title"
+   ],
    "final": "in",
    "finalGroup": "events",
    "finalTags": null,

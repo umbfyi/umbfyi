@@ -9,6 +9,11 @@ Things Matt asked for during newsletter prep that the skills didn't do by themse
   - **Outcome:** Fixed before send.
   - **Suggestion:** `prep-newsletter` phone mode: a video whose length can't be read (YouTube blocks the cloud) should be a row in the end message, asking for the minutes, not left silently at 0. Same for `newsletter-topup`.
 
+- **Ask:** Drop any emojis in item titles (the umBristol meetup came through as "🎄 umBristol Xmas Social 2026"). Only the item's own emoji field should carry one.
+  - **Did:** Took the 🎄 out with `edit-item`, republished at 18:22 UK. Added the rule.
+  - **Outcome:** Fixed before send.
+  - **Suggestion:** Done: newsletter-items (rules section 3), check-newsletter (items check), process-tips (rule 5).
+
 ## 2026-12-02
 
 - **Ask:** Drop the `theming` tag from the baryo.dev post about package dashboards using Umbraco's own UI (morning, after the top-up).

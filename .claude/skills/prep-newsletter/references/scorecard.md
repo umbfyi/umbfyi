@@ -36,7 +36,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
 | 2026-12-09 | tips | 1 keep / 4 drop / 0 unsure (4 already queued as media items) | none (phone mode) | auto |
-| 2026-12-09 | items | 21 keep / 29 changed / 25 drop / 1 unsure (SEOChecker CVE, from the sweep), 24 Days heading added | none yet (phone mode, on the Ask line, shown) | auto |
+| 2026-12-09 | items | 21 keep / 29 changed / 25 drop / 1 unsure (SEOChecker CVE, from the sweep), 24 Days heading added | took the 🎄 emoji out of the umBristol event title; new rule: no emojis in titles | wrong |
 | 2026-12-09 | social | 15 shortlisted, added 8 (6 Social, 1 Community, 1 Watch & Listen) plus the SEOChecker CVE as unsure | none yet (phone mode) | auto |
 | 2026-12-09 | puzzle | STACK, BLOCK LIST, SPRINT; STACK put in | none (phone mode) | auto |
 | 2026-12-09 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |

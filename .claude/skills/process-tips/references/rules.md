@@ -92,7 +92,7 @@ When torn, flag it. A wrong keep is cheap (Matt sees it in the table). A wrong d
 
 ## 5. Title
 
-- **Articles and videos:** the article's own title as written. Don't rewrite it, don't add the site name. Fix only obvious junk: a trailing " | Site name" or " - Medium", HTML entities.
+- **Articles and videos:** the article's own title as written. Don't rewrite it, don't add the site name. Fix only obvious junk: a trailing " | Site name" or " - Medium", HTML entities, emojis (the newsletter adds its own).
 - **Social posts:** write a short, plain headline saying what happened. Examples from the history:
   - "OC.PowerSort has been updated"
   - "The Umbraco Community Store gets a facelift"
