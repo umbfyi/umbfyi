@@ -1,0 +1,1296 @@
+{
+ "issue": "2026-12-09",
+ "savedAt": "2026-12-08T18:15:01Z",
+ "summary": {
+  "workflow": 67,
+  "proposed": {
+   "keep": 21,
+   "changed": 29,
+   "drop": 25,
+   "unsure": 1
+  },
+  "inIssue": 51,
+  "mattFlippedOrEdited": 0
+ },
+ "items": [
+  {
+   "link": "https://24days.in/umbraco-cms/2026/first-class-modals/",
+   "title": "A Window of Opportunity: Making Modals First-Class Content in Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "tips",
+    "backoffice"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/knowit.umbraco.blockpreview",
+   "title": "Knowit.Umbraco.BlockPreview",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "backoffice"
+   ],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "backoffice"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://umbraco.com/blog/security-advisory-security-patches-for-umbraco-cms-umbraco-forms-umbraco-commerce-umbraco-commerce-portal-and-umbraco-automate-now-available/",
+   "title": "Security Advisory: Security Patches for Umbraco CMS, Umbraco Forms, Umbraco Commerce, Umbraco Commerce Portal, and Umbraco Automate now available",
+   "origin": "workflow",
+   "workflowGroup": "Hq",
+   "workflowTags": [
+    "umbracocms",
+    "security",
+    "upgrades"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "emoji",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "hq",
+   "finalTags": [
+    "umbracocms",
+    "security"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/af.umbraco.cloudflare.r2.media.storage",
+   "title": "AF.Umbraco.Cloudflare.R2.Media.Storage",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "infrastructure"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "media"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/clientcraft.visualbuilder.umbraco",
+   "title": "ClientCraft.VisualBuilder.Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.dot-see.com/blog/structured-data-for-umbraco-without-the-code-dotseeschemamapper/",
+   "title": "Structured data for Umbraco, without the code: DotSee.SchemaMapper",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "backoffice",
+    "seo",
+    "releases"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "seo"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/skybrud/Skybrud.Umbraco.Redirects/releases/tag/v17.1.0-beta005",
+   "title": "Skybrud.Umbraco.Redirects 17.1.0-beta005",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://dev.to/shekhartarare/restore-a-sql-server-bak-on-macos-for-umbraco-docker-vs-code-37mn",
+   "title": "Restore a SQL Server .bak on macOS for Umbraco (Docker + VS Code)",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "docker",
+    "guides"
+   ],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "docker",
+    "guides"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/musical-discography/",
+   "title": "Data Modelling a Musical Discography in Umbraco v17",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "source",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.sammullins.co.uk/articles/xstatic-cloudflare-deployers/",
+   "title": "Cloudflare for xStatic: Workers, Pages, Buckets",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "integrations",
+    "deployments",
+    "ai"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "ai",
+    "deployments"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.merchello.ai",
+   "title": "Umbraco.Community.Merchello.AI",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbfy.umbraco.propertyrules",
+   "title": "UMBFY.Umbraco.PropertyRules",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "backoffice"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://umbracocommunity.social/@owaincodes/117739426875005131",
+   "title": "UmbracoTees Day moves to 18 December",
+   "origin": "workflow",
+   "workflowGroup": "Social",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "umbracotees"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/feedback-is-a-gift/",
+   "title": "Feedback Is a Gift: Radical Candor for the Agentic Age",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "business",
+    "tips"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": [
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.dictionary.importexport",
+   "title": "Umbraco.Community.Dictionary.ImportExport",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "translations"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://kjac.dev/posts/rendering-across-a-large-body-of-content/",
+   "title": "Rendering across a large body of content",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "performance",
+    "caching",
+    "comparison"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "performance",
+    "caching"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.DreamBroker/releases/tag/v17.0.0-alpha004",
+   "title": "Limbo.Umbraco.DreamBroker 17.0.0-alpha004",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.Video/releases/tag/v17.0.1",
+   "title": "Limbo.Umbraco.Video 17.0.1",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/someone-should-organise/",
+   "title": "From \"Someone Should Organise Something\" to a Festival",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "festivals",
+    "hosting",
+    "alliancefest"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": [
+    "festivals"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/testing-with-playwright/",
+   "title": "End-to-end testing Umbraco packages with Playwright",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "testing",
+    "automation",
+    "guides"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": [
+    "testing",
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.dynamicimages.usync",
+   "title": "Umbraco.Community.DynamicImages.uSync",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "usync"
+   ],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "usync"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://packages.limbo.works/limbo.umbraco.tasks/releases/v17.0.0-alpha004/",
+   "title": "Limbo.Umbraco.Tasks 17.0.0-alpha004",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.forms.email2pdf",
+   "title": "Umbraco.Community.Forms.Email2Pdf",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoforms",
+    "automation"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "umbracoforms"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://umbraco.com/blog/umbraco-g2-winter-2027-reports/",
+   "title": "G2 Winter 2027: Umbraco Best Usability in Headless CMS and DXP",
+   "origin": "workflow",
+   "workflowGroup": "Hq",
+   "workflowTags": [
+    "headless",
+    "business",
+    "segments"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbracowebsiteoptimizer",
+   "title": "UmbracoWebsiteOptimizer",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "seo",
+    "accessibility"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://uskinned.net/blog/whats-new-in-uskinned-site-builder-74/",
+   "title": "What's new in uSkinned Site Builder 7.4",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "uskinned",
+    "announcement",
+    "theming"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "uskinned"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.nurhakkaya.com/2026/12/how-to-fix-contained-database.html",
+   "title": "How to fix \"contained database authentication\" when importing an Azure SQL Database .bacpac into local SQL Server Express",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "authentication"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "azure"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/automate-checking-social-images/",
+   "title": "Checking social images before they go out with Umbraco Automate",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "automation",
+    "umbracoautomate",
+    "testing"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": [
+    "umbracoautomate"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/parlam.contenthub.umbraco",
+   "title": "Parlam.ContentHub.Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "backoffice",
+    "translations"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "translations"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.dynamicimages",
+   "title": "Umbraco.Community.DynamicImages",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/userlink.umbraco",
+   "title": "Userlink.Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/utpro.feature.urlguard",
+   "title": "uTPro.Feature.UrlGuard",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://umbraco.com/blog/security-heads-up-upcoming-security-patches-for-umbraco-cms-forms-commerce-commerce-portal-and-automate/",
+   "title": "Security Heads-Up: Upcoming Security Patches for Umbraco CMS, Forms, Commerce, Commerce Portal, and Automate",
+   "origin": "workflow",
+   "workflowGroup": "Hq",
+   "workflowTags": [
+    "umbracocms",
+    "security",
+    "upgrades"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://baryo.dev/blog/claude-ai-custom-connector-umbraco-editor-mcp/",
+   "title": "Connect claude.ai to your Umbraco site with HQ's hosted Editor MCP",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "infrastructure",
+    "ai",
+    "deployments"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "ai",
+    "umbracomcp"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.BorgerDk/releases/tag/v17.0.0-alpha004",
+   "title": "Limbo.Umbraco.BorgerDk 17.0.0-alpha004",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/dear-cms-we-need-to-talk/",
+   "title": "Dear CMS, we need to talk",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "ai",
+    "testing"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.sammullins.co.uk/articles/one-issue-is-all-it-takes/",
+   "title": "Building technical confidence to release xStatic",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "automation",
+    "testing",
+    "contributions"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "testing"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.automate.github",
+   "title": "Umbraco.Community.Automate.GitHub",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "automation",
+    "github"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://community.umbraco.com/blog/2026/12/a-day-at-umbraco-dk-festival-2026-in-aarhus/",
+   "title": "A day at Umbraco DK Festival 2026 in Aarhus",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "festivals",
+    "dkfest",
+    "umbracofest"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "festivals",
+    "dkfest"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://carlcod.es/things-ive-done/",
+   "title": "Things I've done",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "hosting",
+    "docker"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.BorgerDk/releases/tag/v17.0.0-alpha003",
+   "title": "Limbo.Umbraco.BorgerDk 17.0.0-alpha003",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/limbo-works/Limbo.Umbraco.Tasks/releases/tag/v17.0.0-alpha003",
+   "title": "Limbo.Umbraco.Tasks 17.0.0-alpha003",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://forum.umbraco.com/t/umbsocial-17-0-0-and-18-0-0-released-social-media-scheduling-in-the-backoffice/8775",
+   "title": "UmbSocial 17.0.0 and 18.0.0 released: social media scheduling in the backoffice",
+   "origin": "workflow",
+   "workflowGroup": "Forum",
+   "workflowTags": [
+    "announcement",
+    "releases",
+    "backoffice"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://carlcod.es/authors/carl-sargunar/",
+   "title": "Carl Sargunar",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://carlcod.es/about/",
+   "title": "Just who is Carl?",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/image-processing-alternatives/",
+   "title": "Image Processing Alternatives In Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "deployments"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.bluesky",
+   "title": "UmbHost.Automate.Bluesky",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.teams",
+   "title": "UmbHost.Automate.Teams",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbsocial.pro",
+   "title": "UmbSocial.Pro",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.pinterest",
+   "title": "UmbHost.Automate.Pinterest",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.x",
+   "title": "UmbHost.Automate.X",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.linkedin",
+   "title": "UmbHost.Automate.LinkedIn",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbsocial.ai",
+   "title": "UmbSocial.AI",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "ai"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbsocial",
+   "title": "UmbSocial",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.mastodon",
+   "title": "UmbHost.Automate.Mastodon",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.meta",
+   "title": "UmbHost.Automate.Meta",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.threads",
+   "title": "UmbHost.Automate.Threads",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbsocial.engage",
+   "title": "UmbSocial.Engage",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoengage"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbhost.automate.googlebusiness",
+   "title": "UmbHost.Automate.GoogleBusiness",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "umbracoautomate"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.pagenotfoundtracker",
+   "title": "Umbraco.Community.PageNotFoundTracker",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbraco-india-user-group/events/317552188/",
+   "title": "Umbraco India User Group - Beyond “AEO-Ready”: What Actually Matters for AI Visibility",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [
+    "ai"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "title",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": [
+    "ai",
+    "virtual"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbraco-virtual/events/316653313/",
+   "title": "Umbraco Community Hour - Virtual Meetup",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [
+    "virtual"
+   ],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": [
+    "virtual"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbraco-india-community/events/317379650/",
+   "title": "Umbraco Users Group India - The Future of Search",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [
+    "search"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "title",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": [
+    "search",
+    "virtual"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbracymru/events/316353507/",
+   "title": "UmbraCymru - December Social",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbraco-us-meetup-group/events/317660108/",
+   "title": "Umbraco US Meetup Group - Umbraco & Holiday Cheer",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "title",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": [
+    "virtual"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbraco-india-community/events/317511572/",
+   "title": "Umbraco Users Group India - Let's Meet Umbraco 19",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "title",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": [
+    "virtual"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.meetup.com/umbristol/events/317355576/",
+   "title": "🎄 umBristol Xmas Social 2026",
+   "origin": "workflow",
+   "workflowGroup": "Events",
+   "workflowTags": [],
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "events",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/umbraco_well-that-was-quick-as-a-rabbit-super-activity-7534179843316580352-RGMZ",
+   "title": "Codegarden 2027 tickets are on sale",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "codegarden"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/umbraco_umbraco-13-reaches-end-of-life-in-one-week-activity-7535666934021836800-X004",
+   "title": "Umbraco 13 reaches End of Life on 14 December",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "umbracocms",
+    "upgrades"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/sdkits-software-inc_release-1100-rc2-for-azure-search-800-activity-7533941502226432000-1Whs",
+   "title": "ExamineX 11 RC for Umbraco 19",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "examinex"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/patrick-de-mooij-504b9413b_release-660-720-patrickdemooij9seotoolkitumbraco-activity-7534621430047481859-kGj9",
+   "title": "SeoToolkit 7.2.0 and 6.6.0 released",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "packages",
+    "seo"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/themarkdrake_full-engagement-activity-7535557931640061952-0w4F",
+   "title": "Humble goes freemium, plus a new Cache Control package",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "packages",
+    "caching"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/the-cogworks_cogworkscogflare-activity-7534204383170002944-z5Gr",
+   "title": "New CogFlare release",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "packages",
+    "caching"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://moriyama.co.uk/insights/speaking-at-umbraco-dk-festival-2026/",
+   "title": "Speaking at Umbraco DK Festival 2026",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "dkfest",
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=fTyN60vf_bw",
+   "title": "Production Failures, Imposter Syndrome & Building a Career in Tech",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "watch-and-listen",
+   "finalTags": [
+    "mvp"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146666",
+   "title": "SEOChecker for Umbraco 13 security vulnerability (CVE-2026-146666)",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "unsure",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "miscellaneous",
+   "finalTags": [
+    "security",
+    "seo"
+   ],
+   "mattChanged": [
+    "group"
+   ]
+  }
+ ]
+}

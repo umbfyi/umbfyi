@@ -2,6 +2,17 @@
 
 What Matt was offered each week and what he chose, newest first. The skill reads this before writing (step 3) and adds to it after saving (step 8). Look for patterns in what he picks and passes on.
 
+## 2026-12-09
+
+Offered (phone mode, no reply yet):
+1. News-led: Security Advisory Dec 8, 26, Umbraco 13 End of Life Next Week, Codegarden 2027 Tickets on Sale and much more...
+2. Theme-led: Security Advisory Dec 8, 26, Testing Umbraco Packages with AI, Umbraco 13 Reaches End of Life and much more...
+3. Community-led: Security Advisory Dec 8, 26, Rendering Large Content Fast, Making Modals First-Class Content and much more...
+
+Recommended: 2. Put in: 2 (phone mode, Matt not asked).
+
+Suggests: themes keep winning, so the AI-built test suites (Playwright for SimpleStats in 24 Days, xStatic's rebuilt tests) led after the advisory.
+
 ## 2026-12-02
 
 Offered (phone mode, no reply yet):
