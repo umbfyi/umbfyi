@@ -41,7 +41,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | 2026-12-09 | puzzle | STACK, BLOCK LIST, SPRINT; STACK put in | none (phone mode) | auto |
 | 2026-12-09 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
 | 2026-12-09 | linkedin | 1 draft, put in | none (phone mode) | auto |
-| 2026-12-09 | fixes | 2 found: em dash in a workflow summary (fixed), no read time on the Off The Backlog video (YouTube blocked, left at 0) | none (phone mode) | auto |
+| 2026-12-09 | fixes | 2 found: em dash in a workflow summary (fixed), no read time on the Off The Backlog video (YouTube blocked, left at 0, and not mentioned in the end message) | gave the length (41 min) after asking why it had none | changed |
 | 2026-12-02 | tips | 1 keep / 1 drop / 0 unsure | none (phone mode) | auto |
 | 2026-12-02 | items | 31 keep / 12 changed / 19 drop / 0 unsure, 24 Days heading added | dropped `theming` from the baryo.dev UUI dashboards post: theming is for backoffice theming or front-end templates (uSkinned), not using the backoffice UI library | wrong |
 | 2026-12-02 | social | 10 shown, added 4 (2 unsure left out and shown) | none (phone mode) | auto |

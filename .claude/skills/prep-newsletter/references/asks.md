@@ -2,6 +2,13 @@
 
 Things Matt asked for during newsletter prep that the skills didn't do by themselves, and how they went. Read at the start of each prep; anything that keeps coming up should move into a skill. Format and rules: `../SKILL.md`, "Log Matt's asks". Newest issue first. This repo is public: no private data.
 
+## 2026-12-09
+
+- **Ask:** Why the Off The Backlog video had no read time. Then gave its length, 41 minutes.
+  - **Did:** Set it with `edit-item`, republished at 18:20 UK.
+  - **Outcome:** Fixed before send.
+  - **Suggestion:** `prep-newsletter` phone mode: a video whose length can't be read (YouTube blocks the cloud) should be a row in the end message, asking for the minutes, not left silently at 0. Same for `newsletter-topup`.
+
 ## 2026-12-02
 
 - **Ask:** Drop the `theming` tag from the baryo.dev post about package dashboards using Umbraco's own UI (morning, after the top-up).
