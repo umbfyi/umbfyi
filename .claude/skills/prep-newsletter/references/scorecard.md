@@ -42,6 +42,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | 2026-12-09 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
 | 2026-12-09 | linkedin | 1 draft, put in | none (phone mode) | auto |
 | 2026-12-09 | fixes | 2 found: em dash in a workflow summary (fixed), no read time on the Off The Backlog video (YouTube blocked, left at 0, and not mentioned in the end message) | gave the length (41 min) after asking why it had none | changed |
+| 2026-12-09 | topup | 1 new, 0 unsure (1 Community blog post added: Justin Neville's Dictionary Import/Export write-up; its forum post dropped as the package is already in Packages; 0 tips; 1 LinkedIn post dropped as vendor marketing). Shown to Matt as items is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-02 | tips | 1 keep / 1 drop / 0 unsure | none (phone mode) | auto |
 | 2026-12-02 | items | 31 keep / 12 changed / 19 drop / 0 unsure, 24 Days heading added | dropped `theming` from the baryo.dev UUI dashboards post: theming is for backoffice theming or front-end templates (uSkinned), not using the backoffice UI library | wrong |
 | 2026-12-02 | social | 10 shown, added 4 (2 unsure left out and shown) | none (phone mode) | auto |
