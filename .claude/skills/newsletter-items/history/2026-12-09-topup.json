@@ -1,6 +1,6 @@
 {
  "issue": "2026-12-09",
- "savedAt": "2026-12-09T06:18:06Z",
+ "savedAt": "2026-12-09T06:54:28Z",
  "summary": {
   "workflow": 2,
   "proposed": {
@@ -10,7 +10,7 @@
    "unsure": 0
   },
   "inIssue": 1,
-  "mattFlippedOrEdited": 0
+  "mattFlippedOrEdited": 1
  },
  "items": [
   {
@@ -48,10 +48,11 @@
    "finalGroup": "community",
    "finalTags": [
     "multilingual",
-    "translations",
-    "backoffice"
+    "translations"
    ],
-   "mattChanged": []
+   "mattChanged": [
+    "contentTags"
+   ]
   }
  ]
 }
