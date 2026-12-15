@@ -7,7 +7,7 @@ Things Matt asked for during newsletter prep that the skills didn't do by themse
 - **Ask:** Wasn't sure about the GitHub release page links for Umbraco CMS 17.9.0, 18.4.0 and 19.0.0 in HQ. Asked what I thought, then said to swap them to releases.umbraco.com. He'd maybe normally put CMS releases in Miscellaneous, but sees the case for HQ.
   - **Did:** Swapped the link and source of all three with `edit-item`, republished at 18:22 UK.
   - **Outcome:** Fixed before send.
-  - **Suggestion:** `newsletter-items` rules (section 1 or a new release section): for Umbraco CMS releases, link the releases.umbraco.com page (`https://releases.umbraco.com/release/umbraco/Umbraco-CMS/<version>`, source `https://releases.umbraco.com`) instead of GitHub. It reads better, and the cloud can't open GitHub anyway. Could also be done in the workflow's feed.
+  - **Suggestion:** `newsletter-items` rules (section 1 or a new release section): for Umbraco CMS releases, link the releases.umbraco.com page (`https://releases.umbraco.com/release/umbraco/Umbraco-CMS/<version>`, source `https://releases.umbraco.com`) instead of GitHub. It reads better, and the cloud can't open GitHub anyway. Could also be done in the workflow's feed. Done: newsletter-items (rules section 10c).
 
 ## 2026-12-09
 

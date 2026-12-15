@@ -155,6 +155,15 @@ Release announcements and notable posts on the Umbraco forum (forum.umbraco.com)
 - Forum posts now come in automatically (the Announcements category feed), so expect most weeks to have some. The feed sets the source to the poster's profile. If one still comes through as the category page (`https://forum.umbraco.com/c/announcements/31`), the poster lookup failed: replace it with the poster's profile as above.
 - **A new package in both Forum and Packages** (the Marketplace item): keep the Marketplace one and drop the forum post, reason "duplicate of [package] (Packages)". The forum is for what the Marketplace misses: package updates, tools that aren't packages, and write-ups.
 
+## 10c. Umbraco CMS releases
+
+The workflow brings in Umbraco CMS releases from GitHub (`https://github.com/umbraco/Umbraco-CMS/releases/tag/release-<version>`). Matt, 15-12-2026.
+
+- Swap the link to the release's page on Umbraco's release site: `https://releases.umbraco.com/release/umbraco/Umbraco-CMS/<version>`, source `https://releases.umbraco.com`. Same notes, laid out far better than GitHub's list of pull requests. Check the page loads first; if it doesn't, keep the GitHub link.
+- They go in Umbraco HQ (category `Hq`), emoji 🔗, after any security advisories and breaking changes.
+- The workflow can't read GitHub release pages, so there's no summary or read time. Write the summary from the releases.umbraco.com page: one sentence on how many fixes and additions there are (and how many from the community), the notable features and any breaking changes. Read time about 1 minute per 230 words of that page.
+- Tags: `umbracocms, releases`, plus `security` if it fixes security issues.
+
 ## 11. Training
 
 - Training sessions come from the Umbraco training site, and the same session often turns up more than once: the same course and date under slightly different links (`/enroll` on the end, a `-0` added to the slug, a different `?id=`). Keep one per session, using the cleanest link.
