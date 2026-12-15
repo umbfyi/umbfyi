@@ -2,6 +2,17 @@
 
 What Matt was offered each week and what he chose, newest first. The skill reads this before writing (step 3) and adds to it after saving (step 8). Look for patterns in what he picks and passes on.
 
+## 2026-12-16
+
+Offered (phone mode, no reply yet):
+1. News-led: Umbraco 19 Is Here, Umbraco Q4 Product Update, Codegarden 2027 Call for Speakers and much more...
+2. Theme-led: Umbraco 19 Is Here, Umbraco Q4 Product Update, Umbraco Meets PostgreSQL and much more...
+3. Community-led: Umbraco 19 Is Here, Community Profiles & Umbraco Wrapped, Paul Seal's v19 Tutorials and much more...
+
+Recommended: 2. Put in: 2 (phone mode, Matt not asked).
+
+Suggests: themes keep winning, so the two PostgreSQL posts (Stéphane Gay's site on PostgreSQL, Fynydd's Umbraco.Search.Postgres) took the third slot after two pieces of HQ news.
+
 ## 2026-12-09
 
 Offered (phone mode, no reply yet):
