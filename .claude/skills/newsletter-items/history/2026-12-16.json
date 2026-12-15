@@ -1,6 +1,6 @@
 {
  "issue": "2026-12-16",
- "savedAt": "2026-12-15T18:16:21Z",
+ "savedAt": "2026-12-15T18:22:13Z",
  "summary": {
   "workflow": 89,
   "proposed": {
@@ -10,7 +10,7 @@
    "unsure": 1
   },
   "inIssue": 68,
-  "mattFlippedOrEdited": 0
+  "mattFlippedOrEdited": 6
  },
  "items": [
   {
@@ -975,12 +975,9 @@
     "consumptionTimeMinutes",
     "contentTags"
    ],
-   "final": "in",
-   "finalGroup": "hq",
-   "finalTags": [
-    "umbracocms",
-    "releases"
-   ],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
    "mattChanged": []
   },
   {
@@ -997,12 +994,9 @@
     "consumptionTimeMinutes",
     "contentTags"
    ],
-   "final": "in",
-   "finalGroup": "hq",
-   "finalTags": [
-    "umbracocms",
-    "releases"
-   ],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
    "mattChanged": []
   },
   {
@@ -1080,12 +1074,9 @@
     "consumptionTimeMinutes",
     "contentTags"
    ],
-   "final": "in",
-   "finalGroup": "hq",
-   "finalTags": [
-    "umbracocms",
-    "releases"
-   ],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
    "mattChanged": []
   },
   {
@@ -1733,6 +1724,54 @@
    "finalGroup": "community",
    "finalTags": [
     "packages"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://releases.umbraco.com/release/umbraco/Umbraco-CMS/17.9.0",
+   "title": "Umbraco CMS 17.9.0",
+   "origin": "added after",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": null,
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "hq",
+   "finalTags": [
+    "umbracocms",
+    "releases"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://releases.umbraco.com/release/umbraco/Umbraco-CMS/18.4.0",
+   "title": "Umbraco CMS 18.4.0",
+   "origin": "added after",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": null,
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "hq",
+   "finalTags": [
+    "umbracocms",
+    "releases"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://releases.umbraco.com/release/umbraco/Umbraco-CMS/19.0.0",
+   "title": "Umbraco CMS 19.0.0",
+   "origin": "added after",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": null,
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "hq",
+   "finalTags": [
+    "umbracocms",
+    "releases"
    ],
    "mattChanged": []
   }

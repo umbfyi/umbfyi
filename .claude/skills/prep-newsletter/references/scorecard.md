@@ -36,7 +36,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
 | 2026-12-16 | tips | 1 keep / 4 drop / 0 unsure (3 already queued as media items, 1 also posted on the forum) | none (phone mode) | auto |
-| 2026-12-16 | items | 7 keep / 60 changed / 29 drop / 1 unsure, 24 Days heading added. Workflow wrote no summaries or package lines this week, so all were written by hand. Paul Seal's 16 tutorial episodes cut to episode 1 (shown) | none yet (phone mode) | auto |
+| 2026-12-16 | items | 7 keep / 60 changed / 29 drop / 1 unsure, 24 Days heading added. Workflow wrote no summaries or package lines this week, so all were written by hand. Paul Seal's 16 tutorial episodes cut to episode 1 (shown) | swapped the 3 Umbraco CMS release links (17.9.0, 18.4.0, 19.0.0) from GitHub to releases.umbraco.com, easier to read; kept in HQ (he might have put them in Miscellaneous) | changed |
 | 2026-12-16 | social | 15 shortlisted, added 8 (6 Social, 2 Community) incl. 1 unsure (Library elements tip, shown); 1 unsure left out (Can-Present, shown) | none yet (phone mode) | auto |
 | 2026-12-16 | puzzle | SCHEMA, HANDLE, DOCTYPE; SCHEMA put in | none (phone mode) | auto |
 | 2026-12-16 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
