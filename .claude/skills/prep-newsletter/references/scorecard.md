@@ -35,6 +35,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | topup | 4 new, 0 unsure (1 Community blog post: Sam Mullins' xStatic wiki, found on LinkedIn; 1 forum post: Karl-Johan Sjögren's code-first tool; Limbo.Umbraco.Christmas added from the Marketplace, its 2 release posts dropped; Skybrud.Umbraco.Redirects 19.0.0 swapped in for 19.0.0-alpha001; 0 tips). All shown to Matt as topup is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-16 | tips | 1 keep / 4 drop / 0 unsure (3 already queued as media items, 1 also posted on the forum) | none (phone mode) | auto |
 | 2026-12-16 | items | 7 keep / 60 changed / 29 drop / 1 unsure, 24 Days heading added. Workflow wrote no summaries or package lines this week, so all were written by hand. Paul Seal's 16 tutorial episodes cut to episode 1 (shown) | swapped the 3 Umbraco CMS release links (17.9.0, 18.4.0, 19.0.0) from GitHub to releases.umbraco.com, easier to read; kept in HQ (he might have put them in Miscellaneous) | changed |
 | 2026-12-16 | social | 15 shortlisted, added 8 (6 Social, 2 Community) incl. 1 unsure (Library elements tip, shown); 1 unsure left out (Can-Present, shown) | none yet (phone mode) | auto |

@@ -1,0 +1,107 @@
+{
+ "issue": "2026-12-16",
+ "savedAt": "2026-12-16T06:18:30Z",
+ "summary": {
+  "workflow": 5,
+  "proposed": {
+   "keep": 1,
+   "changed": 3,
+   "drop": 2,
+   "unsure": 0
+  },
+  "inIssue": 4,
+  "mattFlippedOrEdited": 0
+ },
+ "items": [
+  {
+   "link": "https://forum.umbraco.com/t/a-code-first-approach-in-umbraco/8804",
+   "title": "A \"code first\" approach in Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Forum",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "consumptionTimeMinutes",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "forum",
+   "finalTags": [
+    "packages"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://packages.limbo.works/limbo.umbraco.christmas/releases/v17.0.0/",
+   "title": "Limbo.Umbraco.Christmas 17.0.0",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/limbo.umbraco.christmas",
+   "title": "Limbo.Umbraco.Christmas",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://packages.limbo.works/limbo.umbraco.christmas/releases/v19.0.0/",
+   "title": "Limbo.Umbraco.Christmas 19.0.0",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://github.com/skybrud/Skybrud.Umbraco.Redirects/releases/tag/v19.0.0",
+   "title": "Skybrud.Umbraco.Redirects 19.0.0",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.sammullins.co.uk/articles/xstatic-wiki-with-llms/",
+   "title": "Docs are cheap now: the xStatic wiki with LLMs",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "documentation",
+    "ai"
+   ],
+   "mattChanged": []
+  }
+ ]
+}
