@@ -1,6 +1,6 @@
 {
  "issue": "2026-12-23",
- "savedAt": "2026-12-22T18:10:26Z",
+ "savedAt": "2026-12-22T18:18:16Z",
  "summary": {
   "workflow": 50,
   "proposed": {
@@ -1048,7 +1048,9 @@
     "codegarden",
     "codegarden26"
    ],
-   "mattChanged": []
+   "mattChanged": [
+    "consumptionTimeMinutes"
+   ]
   }
  ]
 }

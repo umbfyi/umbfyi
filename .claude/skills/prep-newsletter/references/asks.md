@@ -8,6 +8,10 @@ Things Matt asked for during newsletter prep that the skills didn't do by themse
   - **Did:** Swapped it for Umbraco Visual Editor (measured: social 3 lines, Instagram 5). Reworded the LinkedIn bullet to Joe's question too. Republished at 18:18 UK.
   - **Outcome:** Fixed before send.
   - **Suggestion:** `newsletter-preheader` step 4: before picking an item, check how the issue's own posts talk about it. Don't headline a package or tool on its own when a post this week questions it; name the post's question instead.
+- **Ask:** Gave the UmbraShow EP 2 video length, 23 minutes (asked for in the end message, as YouTube blocks the cloud).
+  - **Did:** Set it with `edit-item`, republished at 18:18 UK.
+  - **Outcome:** Fixed before send.
+  - **Suggestion:** Second time (also 09-12-2026). `newsletter-items` step 5 already asks in the end message; a way to read YouTube lengths from the cloud (for example the YouTube Data API on the site) would stop the ask.
 
 ## 2026-12-16
 
