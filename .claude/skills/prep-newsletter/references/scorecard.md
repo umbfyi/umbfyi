@@ -35,6 +35,13 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | tips | 1 keep / 0 drop / 0 unsure (ExamineX 11 release post) | none (phone mode) | auto |
+| 2026-12-23 | items | 6 keep / 32 changed / 17 drop / 4 unsure, 24 Days heading added. Workflow again wrote no summaries or package lines, so all written by hand. Unsure shown as items is on the Ask line: Parlam.TMS.ContentHub.Umbraco (looks like a rename of a package from 09-12), UmbraShow EP 2 (no video length), Merchello and Cloud Scheduled Upgrades social posts | none yet (phone mode) | auto |
+| 2026-12-23 | social | 13 shortlisted, added 9 (8 Social, 1 Watch & Listen) incl. 2 unsure (Merchello release, Cloud Scheduled Upgrades, shown); 1 unsure left out (Perplex Umbraco Sessions, shown) | none yet (phone mode) | auto |
+| 2026-12-23 | puzzle | PRESENT, STASH, BRANCH; PRESENT put in | none (phone mode) | auto |
+| 2026-12-23 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
+| 2026-12-23 | linkedin | 1 draft, put in | none (phone mode) | auto |
+| 2026-12-23 | fixes | 1 found: no length on the UmbraShow EP 2 video (YouTube blocked), asked Matt for the minutes | none yet (phone mode) | auto |
 | 2026-12-16 | topup | 4 new, 0 unsure (1 Community blog post: Sam Mullins' xStatic wiki, found on LinkedIn; 1 forum post: Karl-Johan Sjögren's code-first tool; Limbo.Umbraco.Christmas added from the Marketplace, its 2 release posts dropped; Skybrud.Umbraco.Redirects 19.0.0 swapped in for 19.0.0-alpha001; 0 tips). All shown to Matt as topup is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-16 | tips | 1 keep / 4 drop / 0 unsure (3 already queued as media items, 1 also posted on the forum) | none (phone mode) | auto |
 | 2026-12-16 | items | 7 keep / 60 changed / 29 drop / 1 unsure, 24 Days heading added. Workflow wrote no summaries or package lines this week, so all were written by hand. Paul Seal's 16 tutorial episodes cut to episode 1 (shown) | swapped the 3 Umbraco CMS release links (17.9.0, 18.4.0, 19.0.0) from GitHub to releases.umbraco.com, easier to read; kept in HQ (he might have put them in Miscellaneous) | changed |

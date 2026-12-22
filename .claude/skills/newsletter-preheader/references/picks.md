@@ -2,6 +2,17 @@
 
 What Matt was offered each week and what he chose, newest first. The skill reads this before writing (step 3) and adds to it after saving (step 8). Look for patterns in what he picks and passes on.
 
+## 2026-12-23
+
+Offered (phone mode, no reply yet):
+1. News-led: Sync Notifications Removed in Umbraco 21, Umbraco Cloud Scheduled Upgrades, ExamineX for Umbraco 19 and much more...
+2. Theme-led: Sync Notifications Removed in Umbraco 21, Building Umbraco with AI, Umbraco Micro and much more...
+3. Community-led: Sync Notifications Removed in Umbraco 21, Umbraco Visual Editor, Umbraco India Festival Story and much more...
+
+Recommended: 2. Put in: 2 (phone mode, Matt not asked).
+
+Suggests: themes keep winning, so the AI-built work (Claude-built site in 24 Days, Joe Glombek's vibe-coded packages, agent skills for upgrades) took the middle slot after the breaking change.
+
 ## 2026-12-16
 
 Offered (phone mode, no reply yet):
