@@ -2,6 +2,13 @@
 
 Things Matt asked for during newsletter prep that the skills didn't do by themselves, and how they went. Read at the start of each prep; anything that keeps coming up should move into a skill. Format and rules: `../SKILL.md`, "Log Matt's asks". Newest issue first. This repo is public: no private data.
 
+## 2026-12-23
+
+- **Ask:** Change "Umbraco Micro" in the preheader (and so the social card). Joe Glombek's post is about the concerns over using AI to write packages, and Micro is one of those packages, so headlining it on its own sends the wrong message.
+  - **Did:** Swapped it for Umbraco Visual Editor (measured: social 3 lines, Instagram 5). Reworded the LinkedIn bullet to Joe's question too. Republished at 18:18 UK.
+  - **Outcome:** Fixed before send.
+  - **Suggestion:** `newsletter-preheader` step 4: before picking an item, check how the issue's own posts talk about it. Don't headline a package or tool on its own when a post this week questions it; name the post's question instead.
+
 ## 2026-12-16
 
 - **Ask:** Wasn't sure about the GitHub release page links for Umbraco CMS 17.9.0, 18.4.0 and 19.0.0 in HQ. Asked what I thought, then said to swap them to releases.umbraco.com. He'd maybe normally put CMS releases in Miscellaneous, but sees the case for HQ.

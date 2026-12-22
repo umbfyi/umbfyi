@@ -11,7 +11,7 @@ Matt, 25-11-2026: only ask what needs his approval. So in phone mode (the schedu
 - **While on the Ask line:** the run still applies its own pick (so the issue is complete), then shows it to Matt in the end message. No reply means he agrees.
 - **Coming off it:** check steps (tips, items, social, fixes, topup) after 6 issues in a row marked `clean`. Taste steps (puzzle, preheader, LinkedIn) once Matt took the pick unedited in at least 5 of the last 6 issues. `replay`, `unknown` and `skipped` rows don't count and don't break a streak. When one qualifies, take it off and tell him in one line in the end message: "I'll stop asking about <step>. Say if I get one wrong."
 
-Ask: items (02-12-2026, Matt dropped a wrong `theming` tag on a post about package dashboards using the backoffice UI library); topup (09-12-2026, Matt dropped a wrong `backoffice` tag on a package write-up).
+Ask: items (02-12-2026, Matt dropped a wrong `theming` tag on a post about package dashboards using the backoffice UI library); topup (09-12-2026, Matt dropped a wrong `backoffice` tag on a package write-up); preheader (22-12-2026, Matt took out Umbraco Micro: it's one of the vibe-coded packages Joe Glombek's post questions).
 
 Laptop runs (not phone mode) still stop at every step, as the skills say, and log rows the same way.
 
@@ -39,8 +39,8 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 | 2026-12-23 | items | 6 keep / 32 changed / 17 drop / 4 unsure, 24 Days heading added. Workflow again wrote no summaries or package lines, so all written by hand. Unsure shown as items is on the Ask line: Parlam.TMS.ContentHub.Umbraco (looks like a rename of a package from 09-12), UmbraShow EP 2 (no video length), Merchello and Cloud Scheduled Upgrades social posts | none yet (phone mode) | auto |
 | 2026-12-23 | social | 13 shortlisted, added 9 (8 Social, 1 Watch & Listen) incl. 2 unsure (Merchello release, Cloud Scheduled Upgrades, shown); 1 unsure left out (Perplex Umbraco Sessions, shown) | none yet (phone mode) | auto |
 | 2026-12-23 | puzzle | PRESENT, STASH, BRANCH; PRESENT put in | none (phone mode) | auto |
-| 2026-12-23 | preheader | 3 angles, recommended #2 (theme-led), put in | none (phone mode) | auto |
-| 2026-12-23 | linkedin | 1 draft, put in | none (phone mode) | auto |
+| 2026-12-23 | preheader | 3 angles, recommended #2 (theme-led), put in | swapped Umbraco Micro for Umbraco Visual Editor: Micro is one of the vibe-coded packages Joe Glombek's post raises concerns about, so it shouldn't be headlined on its own | wrong |
+| 2026-12-23 | linkedin | 1 draft, put in | Joe Glombek bullet reworded to his question about vibe-coded packages, not Umbraco Micro (follows Matt's preheader fix, not asked by him directly) | auto |
 | 2026-12-23 | fixes | 1 found: no length on the UmbraShow EP 2 video (YouTube blocked), asked Matt for the minutes | none yet (phone mode) | auto |
 | 2026-12-16 | topup | 4 new, 0 unsure (1 Community blog post: Sam Mullins' xStatic wiki, found on LinkedIn; 1 forum post: Karl-Johan Sjögren's code-first tool; Limbo.Umbraco.Christmas added from the Marketplace, its 2 release posts dropped; Skybrud.Umbraco.Redirects 19.0.0 swapped in for 19.0.0-alpha001; 0 tips). All shown to Matt as topup is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-16 | tips | 1 keep / 4 drop / 0 unsure (3 already queued as media items, 1 also posted on the forum) | none (phone mode) | auto |

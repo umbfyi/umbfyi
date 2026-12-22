@@ -9,9 +9,9 @@ Offered (phone mode, no reply yet):
 2. Theme-led: Sync Notifications Removed in Umbraco 21, Building Umbraco with AI, Umbraco Micro and much more...
 3. Community-led: Sync Notifications Removed in Umbraco 21, Umbraco Visual Editor, Umbraco India Festival Story and much more...
 
-Recommended: 2. Put in: 2 (phone mode, Matt not asked).
+Recommended: 2. Put in: 2 (phone mode). Matt then changed it: Umbraco Micro swapped for Umbraco Visual Editor, as Micro is one of the vibe-coded packages Joe Glombek's post raises concerns about. Saved: Sync Notifications Removed in Umbraco 21, Building Umbraco with AI, Umbraco Visual Editor and much more...
 
-Suggests: themes keep winning, so the AI-built work (Claude-built site in 24 Days, Joe Glombek's vibe-coded packages, agent skills for upgrades) took the middle slot after the breaking change.
+Suggests: read what a post says about the thing before headlining it. Don't promote a package on its own when the week's post about it is questioning it. Themes keep winning, so the AI-built work (Claude-built site in 24 Days, Joe Glombek's vibe-coded packages, agent skills for upgrades) took the middle slot after the breaking change.
 
 ## 2026-12-16
 
