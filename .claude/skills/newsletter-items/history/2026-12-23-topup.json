@@ -1,0 +1,102 @@
+{
+ "issue": "2026-12-23",
+ "savedAt": "2026-12-23T06:08:16Z",
+ "summary": {
+  "workflow": 4,
+  "proposed": {
+   "keep": 0,
+   "changed": 4,
+   "drop": 0,
+   "unsure": 1
+  },
+  "inIssue": 5,
+  "mattFlippedOrEdited": 0
+ },
+ "items": [
+  {
+   "link": "https://marketplace.umbraco.com/package/dyfort.umbraco.changedocumenttype",
+   "title": "Dyfort.Umbraco.ChangeDocumentType",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/miniorange.umbraco.scim.client",
+   "title": "miniOrange.Umbraco.SCIM.Client",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": [
+    "authentication"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/kayo.umbraco.analyticscookiesettings",
+   "title": "Kayo.Umbraco.AnalyticsCookieSettings",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.kjeldsen.dev/blog/the-grand-umbraco-hotel-or-the-cat-that-declined-to-be-interviewed/",
+   "title": "The Grand Umbraco Hotel - or the cat that declined to be interviewed",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "ai",
+    "testing"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "ai",
+    "performance"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/pulse/what-did-you-do-war-unruly-umbraco-media-sections-daddy-marc-goodson-ov3xe",
+   "title": "What did you do in the war on unruly Umbraco Media sections, Daddy?",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "unsure",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "media"
+   ],
+   "mattChanged": []
+  }
+ ]
+}

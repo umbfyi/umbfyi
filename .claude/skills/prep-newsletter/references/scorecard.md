@@ -35,6 +35,7 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | topup | 5 new, 1 unsure (1 Community blog post: Kaspar Boel Kjeldsen's Umbraco Benchmark 2.0; 3 Marketplace packages, the Kayo one moved next to its 2 siblings; 1 LinkedIn article from Marc Goodson put in Social, unsure if Community; 0 tips). All shown to Matt as topup is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-23 | tips | 1 keep / 0 drop / 0 unsure (ExamineX 11 release post) | none (phone mode) | auto |
 | 2026-12-23 | items | 6 keep / 32 changed / 17 drop / 4 unsure, 24 Days heading added. Workflow again wrote no summaries or package lines, so all written by hand. Unsure shown as items is on the Ask line: Parlam.TMS.ContentHub.Umbraco (looks like a rename of a package from 09-12), UmbraShow EP 2 (no video length), Merchello and Cloud Scheduled Upgrades social posts | none yet (phone mode) | auto |
 | 2026-12-23 | social | 13 shortlisted, added 9 (8 Social, 1 Watch & Listen) incl. 2 unsure (Merchello release, Cloud Scheduled Upgrades, shown); 1 unsure left out (Perplex Umbraco Sessions, shown) | none yet (phone mode) | auto |
