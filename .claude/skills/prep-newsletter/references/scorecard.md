@@ -35,6 +35,13 @@ Otherwise write `changed` (check steps) or `other pick` / `edited` / `new round`
 
 | Issue | Step | Proposed | Matt's changes | Result |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | tips | skipped: inbox empty | none | skipped |
+| 2026-12-30 | items | 1 keep / 11 changed / 14 drop / 1 unsure, 24 Days heading added (last article, Day 24). 12 already in last issue. Workflow again wrote no summaries or package lines, so all written by hand. Shown as items is on the Ask line: Sikkerhedsvarsler social post added (unsure), True People "Better pages with one question" video dropped as agency marketing (unsure) | none yet (phone mode) | auto |
+| 2026-12-30 | social | 5 shortlisted, added 2 (1 Community: Hjalte Daniel Retz Johansson's tea shop series; 1 Social, unsure: Sikkerhedsvarsler, shown); 3 dropped (Codegarden Early Bird reminder, Skrift 24 Days roundup, Humble free tier) | none yet (phone mode) | auto |
+| 2026-12-30 | puzzle | BACKLOG, RELEASE, UPGRADE; BACKLOG put in | none (phone mode) | auto |
+| 2026-12-30 | preheader | 3 angles, recommended #2 (theme-led), put in, shown as preheader is on the Ask line | none yet (phone mode) | auto |
+| 2026-12-30 | linkedin | 1 draft, put in | none (phone mode) | auto |
+| 2026-12-30 | fixes | 0 found | none (phone mode) | clean |
 | 2026-12-23 | topup | 5 new, 1 unsure (1 Community blog post: Kaspar Boel Kjeldsen's Umbraco Benchmark 2.0; 3 Marketplace packages, the Kayo one moved next to its 2 siblings; 1 LinkedIn article from Marc Goodson put in Social, unsure if Community; 0 tips). All shown to Matt as topup is on the Ask line | none yet (phone mode) | auto |
 | 2026-12-23 | tips | 1 keep / 0 drop / 0 unsure (ExamineX 11 release post) | none (phone mode) | auto |
 | 2026-12-23 | items | 6 keep / 32 changed / 17 drop / 4 unsure, 24 Days heading added. Workflow again wrote no summaries or package lines, so all written by hand. Unsure shown as items is on the Ask line: Parlam.TMS.ContentHub.Umbraco (looks like a rename of a package from 09-12), UmbraShow EP 2 (no video length), Merchello and Cloud Scheduled Upgrades social posts | none yet (phone mode) | auto |

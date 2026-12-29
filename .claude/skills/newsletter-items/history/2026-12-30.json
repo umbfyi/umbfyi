@@ -1,0 +1,442 @@
+{
+ "issue": "2026-12-30",
+ "savedAt": "2026-12-29T18:08:55Z",
+ "summary": {
+  "workflow": 25,
+  "proposed": {
+   "keep": 1,
+   "changed": 11,
+   "drop": 14,
+   "unsure": 1
+  },
+  "inIssue": 13,
+  "mattFlippedOrEdited": 0
+ },
+ "items": [
+  {
+   "link": "https://www.youtube.com/watch?v=bNU9QVHs7Fs",
+   "title": "Umbraco AI - Missing content not in AI answers no music",
+   "origin": "workflow",
+   "workflowGroup": "WatchAndListen",
+   "workflowTags": [
+    "ai",
+    "umbracoai"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/crumpled.verifyownership.dns.cloudflare",
+   "title": "Crumpled.VerifyOwnership.Dns.Cloudflare",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://forum.umbraco.com/t/advanced-permissions-for-umbraco-bugfix-release-v17-5-3-v18-3-3-and-v19-0-2/8820",
+   "title": "Advanced Permissions for Umbraco bugfix release v17.5.3, v18.3.3 and v19.0.2",
+   "origin": "workflow",
+   "workflowGroup": "Forum",
+   "workflowTags": [
+    "authorization"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "consumptionTimeMinutes",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "forum",
+   "finalTags": [
+    "packages"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/uwarden.security",
+   "title": "uWarden.Security",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://baryo.dev/blog/pwa-for-umbraco-0-8/",
+   "title": "PWA for Umbraco 0.8, now it tells you if it works",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://mattbrailsford.dev/bringing-hammerschlagen-online-with-the-naily-log-game",
+   "title": "Bringing Hammerschlagen Online with The Naily Log Game",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "contentTags"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "codegarden",
+    "ai"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbfy.umbraco.hub",
+   "title": "UMBFY.Umbraco.Hub",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/make-rte-great-again/",
+   "title": "Make the Rich Text Editor Great Again",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "rte",
+    "documentation",
+    "backoffice"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary",
+    "source",
+    "contentTags",
+    "group"
+   ],
+   "final": "in",
+   "finalGroup": "24days",
+   "finalTags": [
+    "rte",
+    "backoffice"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/our.umbraco.mailqueue",
+   "title": "Our.Umbraco.MailQueue",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/sharedviews",
+   "title": "SharedViews",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/miniorange.umbraco.2fa",
+   "title": "miniOrange.Umbraco.2FA",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "packages",
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.youtube.com/watch?v=qpn3zA0yzG8",
+   "title": "Umbraco AI - Better pages with one question",
+   "origin": "workflow",
+   "workflowGroup": "WatchAndListen",
+   "workflowTags": [
+    "ai",
+    "umbracoai"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/ai-in-use/",
+   "title": "AI in Use",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "ai"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.nevitech.co.uk/blog/my-2026-umbraco-year-in-review/",
+   "title": "My 2026 Umbraco Year in Review",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "awards",
+    "mvp"
+   ],
+   "proposed": "changed",
+   "claudeChanged": [
+    "summary"
+   ],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "awards",
+    "mvp"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/dyfort.umbraco.changedocumenttype",
+   "title": "Dyfort.Umbraco.ChangeDocumentType",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/miniorange.umbraco.scim.client",
+   "title": "miniOrange.Umbraco.SCIM.Client",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/kayo.umbraco.analyticscookiesettings",
+   "title": "Kayo.Umbraco.AnalyticsCookieSettings",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://baryo.dev/blog/my-blogs-tests-passed-while-every-post-page-returned-500/",
+   "title": "My blog's tests passed while every post page returned 500",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "testing"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.kjeldsen.dev/blog/the-grand-umbraco-hotel-or-the-cat-that-declined-to-be-interviewed/",
+   "title": "The Grand Umbraco Hotel - or the cat that declined to be interviewed",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "ai",
+    "testing"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.nathanielnunes.com/blog/umbraco-cloud-alerts-desk-screen-esp8266-cloudflare-worker",
+   "title": "A desk screen for Umbraco Cloud alerts",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "infrastructure",
+    "umbracocloud"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://24days.in/umbraco-cms/2026/agent-skills-for-upgrades/",
+   "title": "Using agent skills for Umbraco upgrades",
+   "origin": "workflow",
+   "workflowGroup": "Community",
+   "workflowTags": [
+    "upgrades",
+    "ai",
+    "documentation"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/parlam.tms.contenthub.umbraco",
+   "title": "Parlam.TMS.ContentHub.Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/storecanvas.umbraco",
+   "title": "StoreCanvas.Umbraco",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/umbraco.community.merchello.search",
+   "title": "Umbraco.Community.Merchello.Search",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [
+    "search"
+   ],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://marketplace.umbraco.com/package/codebook.umbraco.arabicrtl",
+   "title": "CodeBook.Umbraco.ArabicRtl",
+   "origin": "workflow",
+   "workflowGroup": "Packages",
+   "workflowTags": [],
+   "proposed": "drop",
+   "claudeChanged": [],
+   "final": "out",
+   "finalGroup": null,
+   "finalTags": null,
+   "mattChanged": []
+  },
+  {
+   "link": "https://hjaltedaniel.io/blog/blendid-umbraco-relewise/",
+   "title": "I got a little carried away with a tea shop",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "keep",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "community",
+   "finalTags": [
+    "umbracocommerce",
+    "search"
+   ],
+   "mattChanged": []
+  },
+  {
+   "link": "https://www.linkedin.com/posts/dyrholm_sikkerhedsvarsler-nye-og-aktivt-udnyttede-activity-7541398932346552321-RHBV",
+   "title": "Sikkerhedsvarsler: free security alerts for Umbraco and 40 other web technologies",
+   "origin": "added in review",
+   "workflowGroup": null,
+   "workflowTags": null,
+   "proposed": "unsure",
+   "claudeChanged": [],
+   "final": "in",
+   "finalGroup": "social",
+   "finalTags": [
+    "security"
+   ],
+   "mattChanged": []
+  }
+ ]
+}

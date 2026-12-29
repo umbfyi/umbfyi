@@ -2,6 +2,17 @@
 
 What Matt was offered each week and what he chose, newest first. The skill reads this before writing (step 3) and adds to it after saving (step 8). Look for patterns in what he picks and passes on.
 
+## 2026-12-30
+
+Offered (phone mode, no reply yet):
+1. News-led: Taming the Tiptap Rich Text Editor, Hammerschlagen Goes Online, Brewing a Better Tea Shop and much more...
+2. Theme-led: Looking Back on 2026, Taming the Tiptap Rich Text Editor, An Umbraco Commerce Tea Shop and much more...
+3. Community-led: Hammerschlagen Goes Online, Justin Neville's 2026 in Review, PWA for Umbraco 0.8 and much more...
+
+Recommended: 2. Put in: 2 (phone mode, shown as preheader is on the Ask line).
+
+Suggests: a quiet holiday week with no HQ news, so the year-end look back led.
+
 ## 2026-12-23
 
 Offered (phone mode, no reply yet):
